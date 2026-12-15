@@ -10,9 +10,6 @@
   --heading-color: #ff0070;
   --cover-image: url('../images/cover-image-dark.png');
   --menu-color: #ff0070;
-}
-
-:root {
   --page-gap: 10px;
 }
 
@@ -21,4 +18,3 @@
     --page-gap: 20px;
   }
 }
-
